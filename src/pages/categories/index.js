@@ -1,27 +1,34 @@
 import Link from "next/link";
 import Layout from "../../components/Layout";
-import products from "../../data/products.json";
+import categories from "../../data/categories.json"; // Changed to import from categories.json
 
 export default function CategoriesIndex() {
-  const categories = [...new Set(products.map(p => p.category))];
-
+  // The 'categories' variable now comes directly from our main categories data
   return (
     <Layout>
-      <div className="max-w-4xl mx-auto py-12 px-6">
+      <div className="max-w-6xl mx-auto py-12 px-6">
         <h1 className="text-3xl font-bold mb-10 text-center" style={{ color: 'var(--color-primary)' }}>
-          Product Categories
+          All Categories
         </h1>
-        <div className="space-y-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
           {categories.map(cat => (
-            <Link
-              key={cat}
-              href={`/categories/${cat.replace(/\s+/g, '-').toLowerCase()}`}
-              className="block bg-white p-6 rounded-lg shadow hover:shadow-xl transition duration-300"
-            >
-              <h2 className="text-xl font-semibold capitalize" style={{ color: 'var(--color-text)' }}>
-                {cat.replace("-", " ")}
-              </h2>
-            </Link>
+            <div key={cat.id} className="p-4 rounded-lg shadow-lg" style={{ backgroundColor: 'var(--color-bg-alt)' }}>
+                <h2 className="text-xl font-semibold text-center mb-4" style={{ color: 'var(--color-text)' }}>
+                    {cat.name}
+                </h2>
+                <div className="space-y-2">
+                    {cat.subCategories.map(sub => (
+                        <Link
+                            key={sub.id}
+                            href={`/categories/${sub.id}`}
+                            className="block text-center p-2 rounded-md hover:bg-gray-100/10 hover:underline"
+                            style={{ color: 'var(--color-text-secondary)' }}
+                        >
+                            {sub.name}
+                        </Link>
+                    ))}
+                </div>
+            </div>
           ))}
         </div>
       </div>
