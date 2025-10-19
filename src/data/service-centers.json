@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Warranty Center - Lankelapalem",
+    "address": "Plot no: 198, Prajay Harbour City, Ravada",
+    "city": "Lankelapalem",
+    "pincode": "531020",
+    "phone": "9030374134"
+  },
+  {
+    "id": 2,
+    "name": "Warranty Center - Ongole",
+    "address": "Opp NTP palace, Ongole road, Near RTA office",
+    "city": "Ongole",
+    "pincode": "110019",
+    "phone": "9030374134"
+  }
+]

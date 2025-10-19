@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "LVD Compliance Certificate (EU 2014/35/EU)",
+    "preview": "/certificates/LVD-preview.png",
+    "pdf": "/certificates/LVD Compliance Certificate (EU 2014-35-EU).pdf"
+  },
+  {
+    "id": 2,
+    "title": "GMP Compliance Certificate (WHO Standard)",
+    "preview": "/certificates/GMP-preview.png",
+    "pdf": "/certificates/GMP Compliance Certificate (WHO Standard).pdf"
+  },
+  {
+    "id": 3,
+    "title": "ISO-9001 Registration Certificate (QMS)",
+    "preview": "/certificates/ISO-preview.png",
+    "pdf": "/certificates/ISO-9001 Registration Certificate (QMS).pdf"
+  }
+]

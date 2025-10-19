@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "City Electronics",
+    "address": "rani center, Vizag",
+    "city": "Vizag",
+    "pincode": "560001",
+    "phone": "080-12345678"
+  },
+  {
+    "id": 2,
+    "name": "Metro Appliances",
+    "address": "11-160 Maruti nagar, Ongole",
+    "city": "Ongole",
+    "pincode": "110001",
+    "phone": "011-98765432"
+  }
+]

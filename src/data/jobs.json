@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Sales Executive",
+    "location": "Vijayawada",
+    "description": "Responsible for client acquisition and sales growth.",
+    "applyEmail": "hr@company.com"
+  },
+  {
+    "id": 2,
+    "title": "Service Technician",
+    "location": "Hyderabad",
+    "description": "Handle installation and repair of products.",
+    "applyEmail": "jobs@company.com"
+  }
+]

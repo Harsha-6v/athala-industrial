@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ev-solutions",
+    "name": "EV Solutions",
+    "icon": "/icons/ev-solutions.png",
+    "subCategories": [
+      { "id": "bldc-hub-motor", "name": "BLDC Hub Motor" },
+      { "id": "bldc-high-speed-motors", "name": "BLDC High Speed Motors" },
+      { "id": "ev-battery", "name": "EV Battery" },
+      { "id": "ev-wiring-kit", "name": "EV Wiring Kit" },
+      { "id": "ev-charging-stations", "name": "EV Charging Stations" }
+    ]
+  },
+  {
+    "id": "fans",
+    "name": "Fans",
+    "icon": "/icons/fans.png",
+    "subCategories": [
+      { "id": "bldc-ceiling-fans", "name": "BLDC Ceiling Fans" },
+      { "id": "bldc-pedestal-fans", "name": "BLDC Pedestal Fans" }
+    ]
+  },
+  {
+    "id": "lights",
+    "name": "Lights",
+    "icon": "/icons/lights.png",
+    "subCategories": [
+      { "id": "led-bulbs", "name": "LED Bulbs" },
+      { "id": "led-street-lights", "name": "LED Street Lights" }
+    ]
+  },
+  {
+    "id": "power-solutions",
+    "name": "Power Solutions",
+    "icon": "/icons/power-solutions.png",
+    "subCategories": [
+      { "id": "lithium-inverters", "name": "Lithium Powered Inverters" },
+      { "id": "stabilizers", "name": "Stabilizers" }
+    ]
+  },
+  {
+    "id": "electrical-safety",
+    "name": "Electrical Safety",
+    "icon": "/icons/electrical-safety.png",
+    "subCategories": [
+      { "id": "modular-boxes", "name": "Modular Boxes" },
+      { "id": "extension-spike-boxes", "name": "Extension Spike Boxes" },
+      { "id": "insulation-tapes", "name": "Insulation Tapes" }
+    ]
+  }
+]

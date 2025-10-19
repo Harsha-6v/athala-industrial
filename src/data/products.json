@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "name": "BLDC Hub Motor 500W",
+    "slug": "bldc-hub-motor-500w",
+    "subCategory": "bldc-hub-motor",
+    "shortDesc": "Reliable 500W hub motor for standard E-Bikes.",
+    "description": "A perfect balance of efficiency and performance for daily commuting, our 500W BLDC Hub Motor ensures a smooth and silent ride.",
+    "image": "/images/products/hub-motor-500w.jpg"
+  },
+  {
+    "id": 2,
+    "name": "BLDC Hub Motor 800W",
+    "slug": "bldc-hub-motor-800w",
+    "subCategory": "bldc-hub-motor",
+    "shortDesc": "Upgraded 800W motor for enhanced power.",
+    "description": "Step up your ride with the 800W model, offering better acceleration and hill-climbing capability for more demanding routes.",
+    "image": "/images/products/hub-motor-800w.jpg"
+  },
+  {
+    "id": 3,
+    "name": "BLDC Hub Motor 1500W",
+    "slug": "bldc-hub-motor-1500w",
+    "subCategory": "bldc-hub-motor",
+    "shortDesc": "High-performance 1500W motor for speed.",
+    "description": "For the enthusiast, our 1500W hub motor delivers thrilling speeds and powerful torque for an exceptional riding experience.",
+    "image": "/images/products/hub-motor-1500w.jpg"
+  },
+  {
+    "id": 4,
+    "name": "BLDC Hub Motor 2000W",
+    "slug": "bldc-hub-motor-2000w",
+    "subCategory": "bldc-hub-motor",
+    "shortDesc": "Extreme 2000W power for maximum performance.",
+    "description": "Unleash the ultimate performance with our 2000W motor, designed for high-speed applications and heavy-duty use.",
+    "image": "/images/products/hub-motor-2000w.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Brushless 13T 1000KV Motor",
+    "slug": "brushless-13t-1000kv-motor",
+    "subCategory": "bldc-high-speed-motors",
+    "shortDesc": "Versatile and high-speed brushless motor.",
+    "description": "The 13T 1000KV motor offers a fantastic combination of speed and torque, suitable for a wide range of EV projects.",
+    "image": "/images/products/high-speed-1000kv.jpg"
+  },
+  {
+    "id": 6,
+    "name": "1400 KV DYS Brushless DC Motor",
+    "slug": "1400kv-dys-brushless-motor",
+    "subCategory": "bldc-high-speed-motors",
+    "shortDesc": "High RPM motor for performance applications.",
+    "description": "Achieve incredible speeds with the 1400 KV DYS brushless motor, engineered for high performance and reliability.",
+    "image": "/images/products/high-speed-1400kv.jpg"
+  },
+  {
+    "id": 7,
+    "name": "1500W 60V Brushless DC Motor",
+    "slug": "1500w-60v-brushless-motor",
+    "subCategory": "bldc-high-speed-motors",
+    "shortDesc": "Powerful 1500W motor for heavy-duty use.",
+    "description": "This 1500W, 60V brushless motor is built for power and endurance, perfect for larger electric vehicles and demanding tasks.",
+    "image": "/images/products/high-speed-1500w.jpg"
+  },
+  {
+    "id": 8,
+    "name": "EV Battery 2kWh",
+    "slug": "ev-battery-2kwh",
+    "subCategory": "ev-battery",
+    "shortDesc": "Compact 2kWh lithium-ion battery pack.",
+    "description": "Ideal for smaller E-bikes and scooters, this 2kWh battery provides a reliable power source with a long lifecycle.",
+    "image": "/images/products/battery-2kwh.jpg"
+  },
+  {
+    "id": 9,
+    "name": "EV Battery 3kWh",
+    "slug": "ev-battery-3kwh",
+    "subCategory": "ev-battery",
+    "shortDesc": "Standard 3kWh battery for extended range.",
+    "description": "Our most popular model, the 3kWh battery offers an excellent balance of range, weight, and performance.",
+    "image": "/images/products/battery-3kwh.jpg"
+  },
+  {
+    "id": 10,
+    "name": "EV Battery 5kWh",
+    "slug": "ev-battery-5kwh",
+    "subCategory": "ev-battery",
+    "shortDesc": "High-capacity 5kWh battery for long distances.",
+    "description": "Go the extra mile with our 5kWh battery pack, designed for long-range commuting and touring.",
+    "image": "/images/products/battery-5kwh.jpg"
+  },
+  {
+    "id": 11,
+    "name": "EV Battery 6kWh",
+    "slug": "ev-battery-6kwh",
+    "subCategory": "ev-battery",
+    "shortDesc": "Maximum capacity 6kWh battery pack.",
+    "description": "For the ultimate range and power, our 6kWh battery is the top choice for performance and commercial vehicles.",
+    "image": "/images/products/battery-6kwh.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Universal EV Wiring Kit",
+    "slug": "universal-ev-wiring-kit",
+    "subCategory": "ev-wiring-kit",
+    "shortDesc": "All-in-one wiring solution for your EV build.",
+    "description": "This comprehensive kit includes high-quality, insulated wiring and all necessary connectors for a safe and professional installation.",
+    "image": "/images/products/wiring-kit.jpg"
+  },
+  {
+    "id": 13,
+    "name": "PME Portable EV Charger 7.2kW",
+    "slug": "pme-portable-ev-charger-7kw",
+    "subCategory": "ev-charging-stations",
+    "shortDesc": "Portable 7.2kW charger with 6m cable.",
+    "description": "Charge on the go with this convenient and powerful portable EV charger, compatible with a wide range of electric cars.",
+    "image": "/images/products/portable-charger.jpg"
+  },
+  {
+    "id": 14,
+    "name": "BEVC-DC 001 Fast Charging Station",
+    "slug": "bevc-dc-001-fast-charger",
+    "subCategory": "ev-charging-stations",
+    "shortDesc": "Commercial DC fast charging station.",
+    "description": "Ideal for businesses and public spaces, the BEVC-DC 001 offers rapid, reliable DC fast charging for all compatible vehicles.",
+    "image": "/images/products/dc-fast-charger.jpg"
+  },
+  {
+    "id": 15,
+    "name": "BLDC Ceiling Fan 1200mm (3-Blade)",
+    "slug": "bldc-ceiling-fan-1200mm-3-blade",
+    "subCategory": "bldc-ceiling-fans",
+    "shortDesc": "Energy-efficient 1200mm fan for medium rooms.",
+    "description": "Our standard 3-blade, 1200mm ceiling fan offers whisper-quiet operation and significant energy savings.",
+    "image": "/images/products/ceiling-fan-1200-3.jpg"
+  },
+  {
+    "id": 16,
+    "name": "BLDC Ceiling Fan 1400mm (3-Blade)",
+    "slug": "bldc-ceiling-fan-1400mm-3-blade",
+    "subCategory": "bldc-ceiling-fans",
+    "shortDesc": "Large 1400mm fan for greater air circulation.",
+    "description": "Perfect for larger rooms and living spaces, this 1400mm fan provides powerful airflow with minimal noise.",
+    "image": "/images/products/ceiling-fan-1400-3.jpg"
+  },
+  {
+    "id": 17,
+    "name": "BLDC Ceiling Fan 1200mm (4-Blade)",
+    "slug": "bldc-ceiling-fan-1200mm-4-blade",
+    "subCategory": "bldc-ceiling-fans",
+    "shortDesc": "Stylish 4-blade fan for a modern look.",
+    "description": "This 1200mm fan features four elegantly designed blades for a contemporary aesthetic and excellent performance.",
+    "image": "/images/products/ceiling-fan-1200-4.jpg"
+  },
+  {
+    "id": 18,
+    "name": "BLDC Pedestal Fan 35W 400mm",
+    "slug": "bldc-pedestal-fan-35w-400mm",
+    "subCategory": "bldc-pedestal-fans",
+    "shortDesc": "Low-power 35W fan for personal cooling.",
+    "description": "An incredibly energy-efficient 35W pedestal fan, perfect for personal use in homes and offices.",
+    "image": "/images/products/pedestal-fan-35w.jpg"
+  },
+  {
+    "id": 19,
+    "name": "BLDC Pedestal Fan 100W 450mm",
+    "slug": "bldc-pedestal-fan-100w-450mm",
+    "subCategory": "bldc-pedestal-fans",
+    "shortDesc": "Powerful 100W fan with a large 450mm sweep.",
+    "description": "Delivering strong airflow, this 100W, 450mm pedestal fan is ideal for cooling larger spaces effectively.",
+    "image": "/images/products/pedestal-fan-100w.jpg"
+  },
+  {
+    "id": 20,
+    "name": "BLDC Pedestal Fan 125W 400mm",
+    "slug": "bldc-pedestal-fan-125w-400mm",
+    "subCategory": "bldc-pedestal-fans",
+    "shortDesc": "High-velocity 125W fan for maximum airflow.",
+    "description": "Our most powerful pedestal fan, the 125W model, provides high-velocity cooling for industrial or large-scale use.",
+    "image": "/images/products/pedestal-fan-125w.jpg"
+  },
+  {
+    "id": 21,
+    "name": "LED Bulb 5W",
+    "slug": "led-bulb-5w",
+    "subCategory": "led-bulbs",
+    "shortDesc": "Energy-saving 5W LED for ambient lighting.",
+    "description": "Replace your old incandescent bulbs with our 5W LED, perfect for lamps and ambient lighting applications.",
+    "image": "/images/products/led-bulb-5w.jpg"
+  },
+  {
+    "id": 22,
+    "name": "LED Bulb 9W",
+    "slug": "led-bulb-9w",
+    "subCategory": "led-bulbs",
+    "shortDesc": "Bright 9W LED for general purpose lighting.",
+    "description": "Our best-selling 9W LED bulb provides bright, clear light for any room, while keeping energy costs low.",
+    "image": "/images/products/led-bulb-9w.jpg"
+  },
+  {
+    "id": 23,
+    "name": "LED Street Light 25W",
+    "slug": "led-street-light-25w",
+    "subCategory": "led-street-lights",
+    "shortDesc": "Efficient 25W LED for residential streets.",
+    "description": "Illuminate pathways and residential roads with our durable and weather-resistant 25W LED street light.",
+    "image": "/images/products/street-light-25w.jpg"
+  },
+  {
+    "id": 24,
+    "name": "LED Street Light 35W",
+    "slug": "led-street-light-35w",
+    "subCategory": "led-street-lights",
+    "shortDesc": "Bright 35W LED for main roads.",
+    "description": "Our 35W model offers increased brightness for main roads and public areas, ensuring safety and visibility.",
+    "image": "/images/products/street-light-35w.jpg"
+  },
+  {
+    "id": 25,
+    "name": "LED Street Light 50W",
+    "slug": "led-street-light-50w",
+    "subCategory": "led-street-lights",
+    "shortDesc": "High-power 50W LED for highways.",
+    "description": "For major thoroughfares and highways, the 50W LED street light provides powerful, wide-area illumination.",
+    "image": "/images/products/street-light-50w.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Portable Lithium Inverter 150W",
+    "slug": "portable-lithium-inverter-150w",
+    "subCategory": "lithium-inverters",
+    "shortDesc": "Compact 150W inverter for small devices.",
+    "description": "Power your laptops, phones, and other small electronics on the go with this lightweight and portable 150W inverter.",
+    "image": "/images/products/inverter-150w.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Lithium Power Inverter 1200W",
+    "slug": "lithium-power-inverter-1200w",
+    "subCategory": "lithium-inverters",
+    "shortDesc": "High-capacity 1200W inverter for home backup.",
+    "description": "Keep your essential home appliances running during a power outage with our powerful 1200W lithium inverter.",
+    "image": "/images/products/inverter-1200w.jpg"
+  },
+  {
+    "id": 28,
+    "name": "V-Guard VWI 400 AC Stabilizer",
+    "slug": "v-guard-vwi-400-stabilizer",
+    "subCategory": "stabilizers",
+    "shortDesc": "Reliable stabilizer for air conditioners up to 1.5 tons.",
+    "description": "Protect your air conditioner from harmful voltage fluctuations with the V-Guard VWI 400, ensuring a longer lifespan for your appliance.",
+    "image": "/images/products/stabilizer-vwi-400.jpg"
+  },
+  {
+    "id": 29,
+    "name": "V-Guard VG 500 Voltage Stabilizer",
+    "slug": "v-guard-vg-500-stabilizer",
+    "subCategory": "stabilizers",
+    "shortDesc": "Heavy-duty stabilizer for large appliances.",
+    "description": "The VG 500 is designed to protect your large appliances like refrigerators and washing machines from voltage surges and dips.",
+    "image": "/images/products/stabilizer-vg-500.jpg"
+  },
+  {
+    "id": 30,
+    "name": "2-Way Modular Box",
+    "slug": "2-way-modular-box",
+    "subCategory": "modular-boxes",
+    "shortDesc": "Compact 2-module switch box.",
+    "description": "A sleek and durable modular box for housing two standard switches or sockets.",
+    "image": "/images/products/modular-box-2.jpg"
+  },
+  {
+    "id": 31,
+    "name": "4-Way Modular Box",
+    "slug": "4-way-modular-box",
+    "subCategory": "modular-boxes",
+    "shortDesc": "Standard 4-module switch box.",
+    "description": "Our 4-way modular box is perfect for standard switchboards in homes and offices.",
+    "image": "/images/products/modular-box-4.jpg"
+  },
+  {
+    "id": 32,
+    "name": "6-Way Modular Box",
+    "slug": "6-way-modular-box",
+    "subCategory": "modular-boxes",
+    "shortDesc": "Versatile 6-module switch box.",
+    "description": "Accommodates up to six modules, offering flexibility for more complex switch and socket combinations.",
+    "image": "/images/products/modular-box-6.jpg"
+  },
+  {
+    "id": 33,
+    "name": "8-Way Modular Box",
+    "slug": "8-way-modular-box",
+    "subCategory": "modular-boxes",
+    "shortDesc": "Large 8-module switch box.",
+    "description": "An 8-way modular box for extensive wiring needs in kitchens, living rooms, or commercial spaces.",
+    "image": "/images/products/modular-box-8.jpg"
+  },
+  {
+    "id": 34,
+    "name": "12-Way Modular Box",
+    "slug": "12-way-modular-box",
+    "subCategory": "modular-boxes",
+    "shortDesc": "High-capacity 12-module switch box.",
+    "description": "Our largest modular box, the 12-way, is designed for main switchboards and complex electrical setups.",
+    "image": "/images/products/modular-box-12.jpg"
+  },
+  {
+    "id": 35,
+    "name": "2-Socket Extension Board",
+    "slug": "2-socket-extension-board",
+    "subCategory": "extension-spike-boxes",
+    "shortDesc": "Compact 2-socket extension cord.",
+    "description": "A simple and safe 2-socket extension board with surge protection, ideal for personal use.",
+    "image": "/images/products/extension-2.jpg"
+  },
+  {
+    "id": 36,
+    "name": "3-Socket Extension Board",
+    "slug": "3-socket-extension-board",
+    "subCategory": "extension-spike-boxes",
+    "shortDesc": "3-socket board with individual switches.",
+    "description": "This 3-socket board features individual switches for each outlet, providing extra control and safety.",
+    "image": "/images/products/extension-3.jpg"
+  },
+  {
+    "id": 37,
+    "name": "4-Socket Extension Board",
+    "slug": "4-socket-extension-board",
+    "subCategory": "extension-spike-boxes",
+    "shortDesc": "4-socket board for home and office.",
+    "description": "Our most popular extension board, the 4-socket model, offers a perfect balance of outlets and portability.",
+    "image": "/images/products/extension-4.jpg"
+  },
+  {
+    "id": 38,
+    "name": "8-Socket Extension Board",
+    "slug": "8-socket-extension-board",
+    "subCategory": "extension-spike-boxes",
+    "shortDesc": "Heavy-duty 8-socket board.",
+    "description": "For entertainment centers or workstations, this 8-socket board provides ample outlets with robust surge protection.",
+    "image": "/images/products/extension-8.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Insulation Tape 1.8cm x 6m",
+    "slug": "insulation-tape-1-8cm-6m",
+    "subCategory": "insulation-tapes",
+    "shortDesc": "Standard PVC electrical insulation tape.",
+    "description": "High-quality, durable PVC tape (1.8cm x 6m) for all your electrical insulation needs, ensuring a safe and secure connection.",
+    "image": "/images/products/tape-1.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Insulation Tape 1.7cm x 6m",
+    "slug": "insulation-tape-1-7cm-6m",
+    "subCategory": "insulation-tapes",
+    "shortDesc": "Slightly narrower insulation tape for precision work.",
+    "description": "This 1.7cm wide tape is ideal for more delicate and precise electrical wrapping and insulation jobs.",
+    "image": "/images/products/tape-2.jpg"
+  }
+]
