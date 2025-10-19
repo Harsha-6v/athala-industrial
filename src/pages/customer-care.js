@@ -31,7 +31,7 @@ export default function CustomerCare() {
               </div>
             ))
           ) : (
-            <p className="text-gray-600">No centers found for "{search}".</p>
+            <p className="text-gray-600">No centers found for {search}.</p>
           )}
         </div>
       </div>
