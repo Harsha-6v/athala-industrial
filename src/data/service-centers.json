@@ -1,18 +1,18 @@
 [
   {
     "id": 1,
-    "name": "Warranty Center - Lankelapalem",
-    "address": "Plot no: 198, Prajay Harbour City, Ravada",
-    "city": "Lankelapalem",
-    "pincode": "531020",
-    "phone": "9030374134"
+    "name": "City Electronics",
+    "address": "Gajuwaka, opp lucky shopping mall, shop no-19",
+    "city": "Vizag",
+    "pincode": "530026",
+    "phone": "7331176874"
   },
   {
     "id": 2,
-    "name": "Warranty Center - Ongole",
-    "address": "Opp NTP palace, Ongole road, Near RTA office",
-    "city": "Ongole",
-    "pincode": "110019",
-    "phone": "9030374134"
+    "name": "GD Electricals",
+    "address": "Dabagardens, near cell point, 11-4/5",
+    "city": "Vizag",
+    "pincode": "590026",
+    "phone": "8912706650"
   }
 ]

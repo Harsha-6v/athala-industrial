@@ -1,0 +1,51 @@
+{
+  "milestones": [
+    { "year": "2012", "event": "Foundation idea about Energy Conservation", "description": "The initial spark: conceptualizing ways to conserve energy in everyday appliances." },
+    { "year": "2014", "event": "Deep Research on Energy Conservation", "description": "Focused research into applying energy-saving principles to the growing EV market." },
+    { "year": "2015", "event": "Researched on Feasible EV Solutions", "description": "Identifying practical and effective solutions for energy efficiency in electric vehicles." },
+    { "year": "2021", "event": "Developed Prototype for Energy Efficient EV Solutions", "description": "A major breakthrough: creating a working prototype demonstrating our EV technology." },
+    { "year": "2022", "event": "Company Established Officially", "description": "Athala was officially founded, bringing our vision for sustainable technology to life." },
+    { "year": "2024", "event": "Acquired Patents on EV Solutions", "description": "Securing intellectual property rights for our unique energy-efficient EV technologies." },
+    { "year": "2025", "event": "Launched the First Product Line", "description": "Bringing our first generation of energy-conscious products to the market." }
+  ],
+  "team": [
+    { "name": "D. Pradeep Kumar Reddy", "role": "Chairman & Managing Director", "photo": "/images/team/chairman.jpg" },
+    { "name": "D. Rama Sudharsan Reddy", "role": "Director of operation", "photo": "/images/team/dop.jpg" },
+    { "name": "D. Neelima", "role": "Director of Marketing", "photo": "/images/team/dom.jpg" },
+    { "name": "D. Maheswari ", "role": "Director of Finance", "photo": "/images/team/dof.jpg" }
+  ],
+  "aboutContent": [
+    {
+      "title": "Our Purpose",
+      "text": "At Athala, we aim to empower businesses with reliable, high-performance electrical products.We are committed to engineering quality, driving energy efficiency, and enabling large-scale electrification through technology-driven, customer-focused solutions.",
+      "icon": "/icons/mission.png"
+    },
+    {
+      "title": "Our Vision",
+      "text": "To power a cleaner, smarter, and more efficient world by delivering innovative electrical and EV solutions that accelerate sustainable industrial growth.",
+      "icon": "/icons/vision.png"
+    }
+  ],
+  "testimonials": [
+    { 
+      "text": "We needed a custom batch of BLDC motors on short notice. The Athala team not only delivered on time but also helped with the controller calibration.", 
+      "author": "Deepak Verma, Procurement Manager" 
+    },
+    { 
+      "text": "Sourcing reliable 1000W hub motors was a challenge until we partnered with Athala. Their consistency has helped us scale our e-bike production.", 
+      "author": "Karthik, EV Manufacturer" 
+    },
+    { 
+      "text": "I replaced all the old fans in my home with Athala BLDC models. The drop in my electricity bill was immediate, and they are completely silent.", 
+      "author": "Priya S., Homeowner" 
+    },
+    { 
+      "text": "As a retailer, I value products that don't come back with complaints. Athala's LED lights and modular boxes move fast and stay sold.", 
+      "author": "Suresh Reddy, City Electronics" 
+    },
+    { 
+      "text": "We used their stabilizers and extension boards for our new office setup. Industrial-grade build quality at a very competitive price point.", 
+      "author": "Anil Kumar, Site Engineer" 
+    }
+  ]
+}

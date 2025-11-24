@@ -2,17 +2,23 @@
   {
     "id": 1,
     "name": "City Electronics",
-    "address": "rani center, Vizag",
+    "address": "Gajuwaka, opp lucky shopping mall, shop no-19",
     "city": "Vizag",
-    "pincode": "560001",
-    "phone": "080-12345678"
+    "pincode": "530026",
+    "phone": "7331176874",
+    "openTime": "09:00",
+    "closeTime": "21:00",
+    "mapLink": "https://maps.app.goo.gl/8jDp2y5q6WR2v97s5"
   },
   {
     "id": 2,
-    "name": "Metro Appliances",
-    "address": "11-160 Maruti nagar, Ongole",
-    "city": "Ongole",
-    "pincode": "110001",
-    "phone": "011-98765432"
+    "name": "GD Electricals",
+    "address": "Dabagardens, near cell point, 11-4/5",
+    "city": "Vizag",
+    "pincode": "530026",
+    "phone": "8912706650",
+    "openTime": "10:00",
+    "closeTime": "20:30",
+    "mapLink": "https://maps.app.goo.gl/5uKXFHWqtwtqnzKHA"
   }
 ]

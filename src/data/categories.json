@@ -7,7 +7,7 @@
       { "id": "bldc-hub-motor", "name": "BLDC Hub Motor" },
       { "id": "bldc-high-speed-motors", "name": "BLDC High Speed Motors" },
       { "id": "ev-battery", "name": "EV Battery" },
-      { "id": "ev-wiring-kit", "name": "EV Wiring Kit" },
+      { "id": "ev-kit", "name": "EV Kit" },
       { "id": "ev-charging-stations", "name": "EV Charging Stations" }
     ]
   },

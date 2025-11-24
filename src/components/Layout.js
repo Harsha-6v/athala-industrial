@@ -3,12 +3,13 @@ import Footer from "./Footer";
 
 export default function Layout({ children }) {
   return (
-    <div className="flex flex-col min-h-screen font-sans">
+    <div className="flex flex-col min-h-screen font-sans bg-[var(--color-bg)]">
       {/* Navbar */}
       <Navbar />
 
-      {/* Main Content */}
-      <main className="flex-1">{children}</main>
+      <main className="flex-1 pt-24">
+        {children}
+      </main>
 
       {/* Footer */}
       <Footer />
