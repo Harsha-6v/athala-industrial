@@ -64,9 +64,9 @@ export default function Navbar() {
             <Image
               src="/images/content/logo.png"
               alt="Athala Logo"
-              width={140}
-              height={50}
-              className="h-10 w-auto object-contain"
+              width={200}
+              height={80}
+              className="h-16 w-auto object-contain"
               priority
             />
           </Link>
