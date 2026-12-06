@@ -1,20 +1,20 @@
 [
   {
     "id": 1,
-    "title": "LVD Compliance Certificate (EU 2014/35/EU)",
+    "title": "CE Certificate of Conformity (LVD 2014/35/EU)",
     "preview": "/certificates/LVD-preview.png",
-    "pdf": "/certificates/LVD Compliance Certificate (EU 2014-35-EU).pdf"
+    "pdf": "/certificates/ce-lvd-2014-35-eu-certificate.pdf"
   },
   {
     "id": 2,
-    "title": "GMP Compliance Certificate (WHO Standard)",
+    "title": "GMP Certificate of Registration (Good Manufacturing Practice)",
     "preview": "/certificates/GMP-preview.png",
-    "pdf": "/certificates/GMP Compliance Certificate (WHO Standard).pdf"
+    "pdf": "/certificates/gmp-certificate-of-registration.pdf"
   },
   {
     "id": 3,
-    "title": "ISO-9001 Registration Certificate (QMS)",
+    "title": "ISO 9001:2015 Registration Certificate (QMS)",
     "preview": "/certificates/ISO-preview.png",
-    "pdf": "/certificates/ISO-9001 Registration Certificate (QMS).pdf"
+    "pdf": "/certificates/iso-9001-2015-qms-certificate.pdf"
   }
 ]
